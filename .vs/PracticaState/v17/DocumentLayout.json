@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\luigu\\source\\repos\\PatronState\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9DFD5512-5078-4241-9B03-8B6F238BA335}|PracticaState\\PracticaState.csproj|c:\\users\\luigu\\source\\repos\\patronstate\\practicastate\\semaforobenverde.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DFD5512-5078-4241-9B03-8B6F238BA335}|PracticaState\\PracticaState.csproj|solutionrelative:practicastate\\semaforobenverde.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DFD5512-5078-4241-9B03-8B6F238BA335}|PracticaState\\PracticaState.csproj|C:\\Users\\luigu\\source\\repos\\PatronState\\practicastate\\semaforoaenverde.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DFD5512-5078-4241-9B03-8B6F238BA335}|PracticaState\\PracticaState.csproj|solutionrelative:practicastate\\semaforoaenverde.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DFD5512-5078-4241-9B03-8B6F238BA335}|PracticaState\\PracticaState.csproj|C:\\Users\\luigu\\source\\repos\\PatronState\\practicastate\\crucepeatonal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DFD5512-5078-4241-9B03-8B6F238BA335}|PracticaState\\PracticaState.csproj|solutionrelative:practicastate\\crucepeatonal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DFD5512-5078-4241-9B03-8B6F238BA335}|PracticaState\\PracticaState.csproj|C:\\Users\\luigu\\source\\repos\\PatronState\\practicastate\\tiempos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DFD5512-5078-4241-9B03-8B6F238BA335}|PracticaState\\PracticaState.csproj|solutionrelative:practicastate\\tiempos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DFD5512-5078-4241-9B03-8B6F238BA335}|PracticaState\\PracticaState.csproj|C:\\Users\\luigu\\source\\repos\\PatronState\\practicastate\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DFD5512-5078-4241-9B03-8B6F238BA335}|PracticaState\\PracticaState.csproj|solutionrelative:practicastate\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DFD5512-5078-4241-9B03-8B6F238BA335}|PracticaState\\PracticaState.csproj|C:\\Users\\luigu\\source\\repos\\PatronState\\practicastate\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DFD5512-5078-4241-9B03-8B6F238BA335}|PracticaState\\PracticaState.csproj|solutionrelative:practicastate\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DFD5512-5078-4241-9B03-8B6F238BA335}|PracticaState\\PracticaState.csproj|C:\\Users\\luigu\\source\\repos\\PatronState\\practicastate\\istate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DFD5512-5078-4241-9B03-8B6F238BA335}|PracticaState\\PracticaState.csproj|solutionrelative:practicastate\\istate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DFD5512-5078-4241-9B03-8B6F238BA335}|PracticaState\\PracticaState.csproj|C:\\Users\\luigu\\source\\repos\\PatronState\\practicastate\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DFD5512-5078-4241-9B03-8B6F238BA335}|PracticaState\\PracticaState.csproj|solutionrelative:practicastate\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Logger.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\source\\repos\\PatronState\\PracticaState\\Logger.cs",
+              "RelativeDocumentMoniker": "PracticaState\\Logger.cs",
+              "ToolTip": "C:\\Users\\luigu\\source\\repos\\PatronState\\PracticaState\\Logger.cs",
+              "RelativeToolTip": "PracticaState\\Logger.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T06:43:50.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Tiempos.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\source\\repos\\PatronState\\PracticaState\\Tiempos.cs",
+              "RelativeDocumentMoniker": "PracticaState\\Tiempos.cs",
+              "ToolTip": "C:\\Users\\luigu\\source\\repos\\PatronState\\PracticaState\\Tiempos.cs",
+              "RelativeToolTip": "PracticaState\\Tiempos.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T22:52:13.021Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CrucePeatonal.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\source\\repos\\PatronState\\PracticaState\\CrucePeatonal.cs",
+              "RelativeDocumentMoniker": "PracticaState\\CrucePeatonal.cs",
+              "ToolTip": "C:\\Users\\luigu\\source\\repos\\PatronState\\PracticaState\\CrucePeatonal.cs",
+              "RelativeToolTip": "PracticaState\\CrucePeatonal.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T22:19:00.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SemaforoBEnVerde.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\source\\repos\\PatronState\\PracticaState\\SemaforoBEnVerde.cs",
+              "RelativeDocumentMoniker": "PracticaState\\SemaforoBEnVerde.cs",
+              "ToolTip": "C:\\Users\\luigu\\source\\repos\\PatronState\\PracticaState\\SemaforoBEnVerde.cs",
+              "RelativeToolTip": "PracticaState\\SemaforoBEnVerde.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAqwAsAAABCAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T22:17:17.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SemaforoAEnVerde.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\source\\repos\\PatronState\\PracticaState\\SemaforoAEnVerde.cs",
+              "RelativeDocumentMoniker": "PracticaState\\SemaforoAEnVerde.cs",
+              "ToolTip": "C:\\Users\\luigu\\source\\repos\\PatronState\\PracticaState\\SemaforoAEnVerde.cs",
+              "RelativeToolTip": "PracticaState\\SemaforoAEnVerde.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAqwCwAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T22:14:59.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Istate.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\source\\repos\\PatronState\\PracticaState\\Istate.cs",
+              "RelativeDocumentMoniker": "PracticaState\\Istate.cs",
+              "ToolTip": "C:\\Users\\luigu\\source\\repos\\PatronState\\PracticaState\\Istate.cs",
+              "RelativeToolTip": "PracticaState\\Istate.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T22:13:39.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Context.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\source\\repos\\PatronState\\PracticaState\\Context.cs",
+              "RelativeDocumentMoniker": "PracticaState\\Context.cs",
+              "ToolTip": "C:\\Users\\luigu\\source\\repos\\PatronState\\PracticaState\\Context.cs",
+              "RelativeToolTip": "PracticaState\\Context.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T22:09:43.443Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\luigu\\source\\repos\\PatronState\\PracticaState\\Program.cs",
+              "RelativeDocumentMoniker": "PracticaState\\Program.cs",
+              "ToolTip": "C:\\Users\\luigu\\source\\repos\\PatronState\\PracticaState\\Program.cs",
+              "RelativeToolTip": "PracticaState\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-26T22:09:31.4Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

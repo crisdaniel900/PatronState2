@@ -1,0 +1,27 @@
+2025-11-26 22:45:51 | Semáforo A: Amarillo | Semáforo B: Rojo
+2025-11-26 22:45:53 | Semáforo A: Amarillo | Semáforo B: Rojo
+2025-11-26 22:45:54 | Cruce peatonal activado (Semáforo A: Rojo | Semáforo B: Rojo)
+2025-11-26 22:45:56 | Semáforo A: Amarillo | Semáforo B: Rojo
+2025-11-26 22:45:58 | Semáforo A: Amarillo | Semáforo B: Rojo
+2025-11-26 22:45:59 | Cruce peatonal activado (Semáforo A: Rojo | Semáforo B: Rojo)
+2025-11-26 22:46:01 | Semáforo A: Amarillo | Semáforo B: Rojo
+2025-11-26 22:46:03 | Semáforo A: Amarillo | Semáforo B: Rojo
+2025-11-26 22:46:04 | Cruce peatonal activado (Semáforo A: Rojo | Semáforo B: Rojo)
+2025-11-26 22:46:06 | Semáforo A: Amarillo | Semáforo B: Rojo
+2025-11-26 22:46:08 | Semáforo A: Amarillo | Semáforo B: Rojo
+2025-11-26 22:46:09 | Cruce peatonal activado (Semáforo A: Rojo | Semáforo B: Rojo)
+2025-11-26 22:46:12 | Semáforo A: Amarillo | Semáforo B: Rojo
+2025-11-26 22:46:14 | Semáforo A: Amarillo | Semáforo B: Rojo
+2025-11-26 22:46:15 | Cruce peatonal activado (Semáforo A: Rojo | Semáforo B: Rojo)
+2025-11-26 22:57:01 | Semáforo A: Amarillo | Semáforo B: Rojo
+2025-11-26 22:57:07 | Semáforo A: Amarillo | Semáforo B: Rojo
+2025-11-26 22:57:10 | Cruce peatonal activado (Semáforo A: Rojo | Semáforo B: Rojo)
+2025-11-26 22:57:16 | Semáforo A: Amarillo | Semáforo B: Rojo
+2025-11-26 22:57:22 | Semáforo A: Amarillo | Semáforo B: Rojo
+2025-11-26 22:57:25 | Cruce peatonal activado (Semáforo A: Rojo | Semáforo B: Rojo)
+2025-11-26 22:57:31 | Semáforo A: Amarillo | Semáforo B: Rojo
+2025-11-26 22:58:25 | Semáforo A: Amarillo | Semáforo B: Rojo
+2025-11-26 22:58:31 | Semáforo B: Amarillo | Semáforo A: Rojo
+2025-11-26 22:58:34 | Cruce peatonal activado (Semáforo A: Rojo | Semáforo B: Rojo)
+2025-11-26 22:58:40 | Semáforo A: Amarillo | Semáforo B: Rojo
+2025-11-26 23:08:31 | Semáforo A: Amarillo | Semáforo B: Rojo

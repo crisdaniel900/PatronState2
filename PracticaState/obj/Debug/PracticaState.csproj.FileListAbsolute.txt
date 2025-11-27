@@ -1,0 +1,14 @@
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u4\PracticaState\PracticaState\bin\Debug\PracticaState.exe.config
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u4\PracticaState\PracticaState\bin\Debug\PracticaState.exe
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u4\PracticaState\PracticaState\bin\Debug\PracticaState.pdb
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u4\PracticaState\PracticaState\obj\Debug\PracticaState.csproj.AssemblyReference.cache
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u4\PracticaState\PracticaState\obj\Debug\PracticaState.csproj.CoreCompileInputs.cache
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u4\PracticaState\PracticaState\obj\Debug\PracticaState.exe
+C:\Users\Cris\OneDrive\Documentos\2025\7mo\Patrones\u4\PracticaState\PracticaState\obj\Debug\PracticaState.pdb
+C:\Users\luigu\Source\Repos\PatronState\PracticaState\bin\Debug\PracticaState.exe.config
+C:\Users\luigu\Source\Repos\PatronState\PracticaState\bin\Debug\PracticaState.exe
+C:\Users\luigu\Source\Repos\PatronState\PracticaState\bin\Debug\PracticaState.pdb
+C:\Users\luigu\Source\Repos\PatronState\PracticaState\obj\Debug\PracticaState.csproj.AssemblyReference.cache
+C:\Users\luigu\Source\Repos\PatronState\PracticaState\obj\Debug\PracticaState.csproj.CoreCompileInputs.cache
+C:\Users\luigu\Source\Repos\PatronState\PracticaState\obj\Debug\PracticaState.exe
+C:\Users\luigu\Source\Repos\PatronState\PracticaState\obj\Debug\PracticaState.pdb
